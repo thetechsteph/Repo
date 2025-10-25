@@ -1,0 +1,12 @@
+.done{
+  text-decoration: line-through;
+  color: gray;
+}
+
+.newlist{
+  background: green;
+}
+
+.none{
+  display: none;
+}
