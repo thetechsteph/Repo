@@ -1,12 +1,143 @@
-.done{
-  text-decoration: line-through;
-  color: gray;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
 }
 
-.newlist{
-  background: green;
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  min-height: 100vh;
+  
 }
 
-.none{
-  display: none;
+header {
+  text-align: center;
+  padding: 1.5rem;
+}
+
+header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  background: linear-gradient(to right, #00f5ff, #00ffa6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+#products {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 1rem;
+  
+  backdrop-filter: blur(10px);
+}
+
+#products h2 {
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.product {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.product img {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  background: #222;
+}
+
+.product h3 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.product p {
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+.description{
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.add-cart {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #000;
+  background: linear-gradient(135deg, #00f5ff, #00ffa6);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.add-cart:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 255, 200, 0.4);
+}
+
+
+#cart {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 1.5rem;
+  backdrop-filter: blur(10px);
+}
+
+#cart h2 {
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+#cart-summary {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 1rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+#cart-summary p {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.remove{
+  padding: 5px;
+  background-color: red;
+  border-radius: 5px;
+  border: none;
+  margin: 0.5rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 768px) {
+  main {
+    grid-template-columns: 1fr;
+  }
 }
